@@ -1,0 +1,24 @@
+# Node modules
+node_modules/
+server/node_modules/
+firebase-auth/node_modules/
+firebase-auth/.env
+
+server/.env
+
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Environment variables
+.env
+
+# Build output
+dist/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
